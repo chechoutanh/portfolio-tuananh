@@ -773,6 +773,7 @@ export const details: Detail[] = [
       "A browser-based 3D celestial-sphere simulator for teaching basic astronomy, built with the USAC Astronomy Club.",
     links: [
       { label: "Web app (Vietnamese)", href: "https://astrosphere.clbtvusac.com/" },
+      { label: "Workshop post", href: "https://www.facebook.com/share/p/18uPBnU2va/" },
       { label: "USAC", href: "#usac" },
     ],
     hero: [
@@ -794,6 +795,13 @@ export const details: Detail[] = [
     math: {
       label: "Applied Math",
       text: "Spherical trigonometry and coordinate rotations turned into code, with every result checked numerically against a reference library to under 0.1°.",
+    },
+    impact: {
+      title: "Impact",
+      bullets: [
+        "Introduced at a USAC workshop (Sep 2026).",
+        "Now used in USAC's own classes to teach how the sky moves with time and latitude.",
+      ],
     },
     tags: ["Applied Math", "Spherical astronomy", "3D web", "Automated tests"],
     gallery: {
