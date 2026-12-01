@@ -100,7 +100,7 @@ export const home = {
         value: "6",
         valueLabel: "Medals & awards",
         title: "Achievements",
-        text: "Gold at STEMCO Physics, 4th of 100 teams at RMIT Tech Camp 2026, and olympiad medals in mathematics.",
+        text: "4th of 100 teams at RMIT Tech Camp 2026 with our anti-scam AI, plus olympiad medals in physics and mathematics.",
       },
       {
         href: "#leadership",
@@ -111,17 +111,17 @@ export const home = {
       },
       {
         href: "#projects",
-        value: "32/32",
-        valueLabel: "Simulated faults caught by JointGuard AI (in-range test set)",
+        value: "5",
+        valueLabel: "Engineering projects",
         title: "Projects",
-        text: "A robot-arm fault detector, a homemade refractor telescope, an anti-scam AI and two astronomy tools.",
+        text: "A detector for worn robot-arm joints tested on a real industrial arm, an observing planner used by four astronomy clubs, a homemade telescope, an anti-scam AI and a 3D sky simulator.",
       },
       {
         href: "#internship",
         value: "3",
         valueLabel: "Labs & internships",
         title: "Internship",
-        text: "Industrial robot control at the HCMUT Control & Automation Lab, data analysis and physics lab work.",
+        text: "Industrial robot control at the Control & Automation Lab of Ho Chi Minh City University of Technology (HCMUT), data analysis and physics lab work.",
       },
       {
         href: "#hobby",
@@ -140,7 +140,7 @@ export const achievements = {
   kicker: "Honors & Awards",
   title: "Achievements & Recognition",
   intro:
-    "Competitions in physics, mathematics and innovation, from international olympiads to a national tech camp where our team built an AI tool against online scams.",
+    "4th of 100 teams at RMIT Tech Camp 2026, a national innovation competition, with an AI tool our team built against online scams; plus olympiad medals in physics and mathematics.",
   hero: [
     I("rmit-tech-camp.jpg", "RMIT Tech Camp 2026 4th place certificate"),
     I("stemco-gold.jpg", "STEMCO Physics gold certificate"),
@@ -184,7 +184,7 @@ export type Detail = {
   /** Optional "Impact" section on the detail page */
   impact?: { title: string; bullets: string[] };
   tags?: string[];
-  gallery: { caption: string; images: Img[] };
+  gallery: { title?: string; caption: string; images: Img[] };
   /** Shown on the Leadership / Projects list pages */
   card: { subtitle?: string; shots: Img[]; stats: Stat[]; bullets?: string[] };
 };
@@ -194,10 +194,10 @@ export const details: Detail[] = [
   {
     slug: "pasc",
     group: "leadership",
-    role: "Vice President · Sep 2025 – Present",
+    role: "Vice President · Sep 2025 – Sep 2026",
     title: "PAsC Astronomy Club",
     intro:
-      "The astronomy club of VNU-HCM High School for the Gifted. I help run its 40 members, a student research team, and public workshops that put telescopes in front of hundreds of people.",
+      "The astronomy club of VNU-HCM High School for the Gifted. A long-time member, I served as Vice President for the 2025–2026 term, helping run its 40 members, a student research team, and public workshops that put telescopes in front of hundreds of people.",
     links: [
       { label: "Fanpage", href: "https://www.facebook.com/ptnkastronomyclub" },
       { label: "HELIOS", href: "https://drive.google.com/drive/folders/1c2HT-epBzwCxnD8LMttI07JGfefEfmVu" },
@@ -260,10 +260,10 @@ export const details: Detail[] = [
   {
     slug: "usac",
     group: "leadership",
-    role: "Vice President → Project Lead · Jan 2025 – Present",
+    role: "Vice President (Jan – Sep 2025) → AstroSphere Project Lead",
     title: "USAC Astronomy Club",
     intro:
-      "The University of Science astronomy club, with 24,000+ followers. I was Vice President (Jan – Sep 2025) and have been Project Lead since Sep 2025.",
+      "The University of Science astronomy club, with 24,000+ followers. I was Vice President from Jan to Sep 2025. I have since stepped back from day-to-day club work to lead the club's AstroSphere project.",
     links: [
       { label: "Fanpage", href: "https://www.facebook.com/clbusac" },
       { label: "AstroSphere", href: "#astrosphere" },
@@ -275,10 +275,10 @@ export const details: Detail[] = [
     ],
     bulletsTitle: "What I did",
     bullets: [
-      "Co-coordinated 15+ events with 6,000+ participants in total, including talk shows, school exchanges and stargazing and Moon-observing nights that drew 500+ people.",
+      "As Vice President, co-coordinated 15+ events with 6,000+ participants in total, including talk shows, school exchanges and stargazing and Moon-observing nights that drew 500+ people.",
       "Booth highlights: the 2025 Space Science Festival (solar observing for hundreds of visitors) and 2025 Student–Enterprise Day alongside 33 companies.",
       "Supported the club's academic articles and shared telescopes and mounts with PAsC.",
-      "Now lead small product projects, including AstroSphere's orbital computation team.",
+      "Now focus only on AstroSphere, leading its orbital computation team, with less time in other club activities.",
     ],
     stats: [
       { value: "24,000+", label: "Followers" },
@@ -326,7 +326,7 @@ export const details: Detail[] = [
     role: "Co-Founder · Apr 2026 – Present",
     title: "Solar Pulse Hub",
     intro:
-      "An e-waste and solar-energy initiative: we raise funds by collecting e-waste for recycling, donate solar lights and scholarships, and teach children how energy works.",
+      "An e-waste and solar-energy initiative: we raise funds by collecting e-waste for recycling, donate solar lights and scholarships, and teach children how energy works. Our trips and classes ran in summer 2026; since then we run donation campaigns.",
     links: [{ label: "Website", href: "https://solarpulsehub.lovable.app/" }],
     hero: [
       I("solar-1.jpg", "Solar Pulse Hub fundraising station"),
@@ -336,8 +336,9 @@ export const details: Detail[] = [
     bulletsTitle: "What I did",
     bullets: [
       "Raised 15,000,000 VND (~US$570) by collecting e-waste for recycling.",
-      "Taught 6+ sessions on kinetic and solar energy to 40+ children at Tam Duc Shelter.",
+      "Taught 6+ sessions on kinetic and solar energy to 40+ children at Tam Duc Shelter (summer 2026).",
       "Donated 7 solar lights and supplies (~US$420) plus 40 scholarships to Tam Duc Shelter and Suoi Tuong Village.",
+      "Now keep the initiative going through online donation campaigns.",
     ],
     stats: [
       { value: "15M", label: "Raised", note: "VND from e-waste" },
@@ -375,7 +376,7 @@ export const details: Detail[] = [
     role: "President · Jan 2025 – Present",
     title: "MathMarvel",
     intro:
-      "A STEM outreach club. Our biggest project, SENSTEM, brought a hands-on science fair and classes to students in Dong Thap.",
+      "A STEM outreach club. Our biggest project, SENSTEM, brought a hands-on science fair and classes to students in Dong Thap in summer 2025. Since then the club's work is mainly writing and posting articles; teaching happens in summer.",
     links: [{ label: "Fanpage", href: "https://www.facebook.com/MathMarvel.Club" }],
     hero: [
       I("mm-1.jpg", "Teaching a class in Dong Thap"),
@@ -384,9 +385,10 @@ export const details: Detail[] = [
     ],
     bulletsTitle: "What I did",
     bullets: [
-      "Ran \"SENSTEM,\" a STEM outreach campaign in Dong Thap with a hands-on science fair (water rockets, remote-controlled cars).",
+      "Ran \"SENSTEM\" (summer 2025), a STEM outreach campaign in Dong Thap with a hands-on science fair (water rockets, remote-controlled cars).",
       "Organized English communication classes for 100 students.",
       "Distributed 28,000,000 VND (~US$1,080) in aid, including 30 health insurance scholarships and 100+ school supply packages.",
+      "Outside summer, keep the club active by writing and posting its articles.",
     ],
     stats: [
       { value: "100", label: "Students taught", note: "English classes" },
@@ -487,7 +489,7 @@ export const details: Detail[] = [
     role: "Independent Researcher · Jan 2026 – Present",
     title: "JointGuard AI",
     intro:
-      "An open-source study, developed in simulation and now tested on first real-arm recordings: can control signals alone reveal rising joint friction in robot arms? Advised by Dr. Nguyen Vinh Hao (HCMUT) and M.Sc. Phung Van Hung (VNU-HCM High School for the Gifted).",
+      "Can a robot arm tell that one of its joints is wearing out, using only signals it already measures? Built in simulation, now tested on a real industrial arm. Advised by Dr. Nguyen Vinh Hao (Ho Chi Minh City University of Technology, HCMUT) and M.Sc. Phung Van Hung (VNU-HCM High School for the Gifted).",
     links: [
       { label: "GitHub", href: "https://github.com/chechoutanh/JointGuard-AI" },
       { label: "Project page", href: "https://jointguardaii.vercel.app/" },
@@ -499,21 +501,26 @@ export const details: Detail[] = [
     ],
     bulletsTitle: "How it works",
     bullets: [
-      "Built a physics-based robot-arm simulator and fault-injection framework, and a detector that uses only joint torque and tracking error.",
-      "Random Forest detector under a leakage-free protocol: caught 32/32 faulty test runs (0.21 false alarms/min) vs. 16/32 for an error-threshold baseline; identified the faulty joint in 30/32.",
-      "Diagnosed its failure on held-out heavier, faster conditions (26/40 faults caught, 3.9 false alarms/min) and fixed it with physics-residual features from the equations of motion: on a fresh stress set, 40/40 faults caught at 0.08 false alarms/min.",
-      "Extended the physics rule from 2 to 7 joints on a simulated KUKA LBR iiwa (only the alarm threshold re-chosen on validation): 42/42 faults caught on a held-out heavier, faster set, at 0.85 false alarms/min vs. 17/42 for a tracking-error baseline.",
-      "Tested on 80 real recordings from the L and U axes of a Yaskawa arm: models trained only in simulation did not transfer (false alarms on every healthy run), while a Random Forest trained on the real data caught 12/12 faulty test runs at 0.75 false alarms/min. Small test set; diagnosis not yet tested on real data.",
-      "Released open source (MIT) with 41 automated tests, a technical report, a desktop demo and a web demo.",
-      "Grew out of my internship with industrial robot arms at HCMUT.",
+      "The idea: a worn joint needs more force to move. I built a robot-arm simulator that adds this extra friction to any joint, and a detector that watches only two signals the controller already records.",
+      "In simulation it caught every faulty run (32 of 32) and found the right joint in 30. A simple threshold check caught only half.",
+      "It failed on faster, heavier motions it had never seen. Adding the arm's equations of motion as inputs fixed it (40 of 40), and the fix also worked on a 7-joint industrial arm model.",
+      "On a real Yaskawa robot, models trained only in simulation failed. A model trained on 80 real recordings caught 12 of 12 faulty runs; the test set is small, so this is a first result.",
+      "Started during my internship with industrial robot arms at HCMUT.",
     ],
     stats: [
-      { value: "32/32", label: "Faulty runs caught", note: "Simulation, in-range test set; baseline 16/32" },
-      { value: "30/32", label: "Faulty joint found", note: "Test runs" },
-      { value: "0.21", label: "False alarms", note: "Per healthy minute, test set" },
-      { value: "0.08", label: "After the physics fix", note: "False alarms/min on a fresh stress set (was 4.7)" },
-      { value: "12/12", label: "Faults caught on real Yaskawa data", note: "Trained on real runs; 0.75 false alarms/min" },
+      { value: "32/32", label: "Faulty runs caught", note: "In simulation; simple check: 16/32" },
+      { value: "40/40", label: "After the physics fix", note: "Harder, unseen motions; before: 26/40" },
+      { value: "12/12", label: "On a real Yaskawa arm", note: "Faulty runs caught; small test set" },
     ],
+    impact: {
+      title: "Impact",
+      bullets: [
+        "No new hardware: early wear warnings from signals a robot controller already records.",
+        "Showed where simulation is not enough: real recordings are needed before trusting the method on a real arm.",
+        "My advisor, Dr. Nguyen Vinh Hao, approved moving the work from simulation to a real robot arm.",
+        "Open and checkable: code, 41 automated tests, a technical report and two demos, public under MIT. Work is ongoing.",
+      ],
+    },
     math: {
       label: "Mechanical Engineering · Applied Math",
       text: "Modeled the arm from its equations of motion, with a joint fault represented as extra friction torque; then treated detection as a statistics problem, trading missed faults against false alarms per minute.",
@@ -529,13 +536,17 @@ export const details: Detail[] = [
       ],
     },
     card: {
+      subtitle: "Spotting worn robot-arm joints from control signals alone; built in simulation, now tested on a real industrial arm.",
       shots: [
         I("jg-1.jpg", "JointGuard AI project page"),
         I("jg-2.jpg", "Simulated robot arm raising an anomaly alarm"),
         I("jg-3.jpg", "Two-joint arm model built from the equations of motion"),
         I("jg-4.jpg", "How a joint fault shows up inside the physics"),
       ],
-      stats: [{ value: "32/32", label: "Faulty test runs caught", note: "In simulation; baseline 16/32" }],
+      stats: [
+        { value: "32/32", label: "Faulty runs caught in simulation", note: "Simple check: 16/32" },
+        { value: "12/12", label: "On a real Yaskawa arm", note: "Small test set" },
+      ],
     },
   },
   {
@@ -660,7 +671,7 @@ export const details: Detail[] = [
     role: "Developer · Feb 2025 – Present",
     title: "SkyScore",
     intro:
-      "An open-source observing planner, advised by Dr. Nguyen Ngoc Duy. Four astronomy clubs (USAC, PAsC, PAC, SEAC) use it; its saved forecast picked the observing time at 11 of 20 logged sessions, including the HELIOS workshop.",
+      "An open-source observing planner, advised by Dr. Nguyen Ngoc Duy. Four astronomy clubs use it: USAC (University of Science), PAsC (my school), PAC (Huynh Man Dat High School for the Gifted) and SEAC (International University). Its saved forecast picked the observing time at 11 of 20 logged sessions, including the HELIOS workshop.",
     links: [
       { label: "Website", href: "https://skycore.streamlit.app/" },
       { label: "GitHub", href: "https://github.com/chechoutanh/Skycore" },
@@ -691,17 +702,15 @@ export const details: Detail[] = [
       bullets: [
         "Used by four astronomy clubs (USAC, PAsC, PAC at Huynh Man Dat High School, SEAC at IU) across 30+ observing sessions.",
         "At 11 of the 20 logged sessions, the saved SkyScore forecast set the observing time, including the HELIOS workshop.",
-        "Events it helped plan reached 1,200+ club participants and 10,000+ event attendances (organisers' estimates; not all of it is due to SkyScore).",
+        "Across those 30+ sessions in 16 places, the clubs directly reached 1,223+ people. Many sessions were booths at larger public events, whose total attendance was 10,321+ by organisers' estimates; not all of this reach is due to SkyScore.",
         "Each session is logged in the app with photos and a link to the club's post.",
       ],
     },
     tags: ["Applied Math", "Astropy", "Streamlit", "Optimization", "Machine learning"],
     gallery: {
-      caption: "app · README · sessions planned with SkyScore",
+      title: "Applied Sessions",
+      caption: "observing sessions planned with SkyScore",
       images: [
-        I("sky-1.jpg", "SkyScore app: best observing window and hourly score"),
-        I("sky-2.jpg", "SkyScore criteria and predicted seeing charts"),
-        I("sky-3.jpg", "SkyScore README: pipeline and mathematical model"),
         I("sky-ev-01.jpg", "Spreading astronomy in An Giang"),
         I("sky-ev-02.jpg", "Spreading astronomy in An Giang"),
         I("sky-ev-03.jpg", "PAC stargazing meetup for the planetary parade, Rach Gia 2026"),
@@ -730,8 +739,8 @@ export const details: Detail[] = [
         I("sky-ev-26.jpg", "International Community Astronomy Week 2026"),
         I("sky-ev-27.jpg", "HELIOS workshop"),
         I("sky-ev-28.jpg", "HELIOS workshop"),
-        I("sky-ev-29.jpg", "PTNK Open Day 2026–2027"),
-        I("sky-ev-30.jpg", "PTNK Open Day 2026–2027"),
+        I("sky-ev-29.jpg", "Open Day at VNU-HCM High School for the Gifted (PTNK), 2026–2027"),
+        I("sky-ev-30.jpg", "Open Day at VNU-HCM High School for the Gifted (PTNK), 2026–2027"),
         I("sky-ev-31.jpg", "Science Fair, day 1"),
         I("sky-ev-32.jpg", "Science Fair, day 1"),
         I("sky-ev-33.jpg", "Science Fair, day 2"),
@@ -741,7 +750,7 @@ export const details: Detail[] = [
       ],
     },
     card: {
-      subtitle: "Open-source observing planner, advised by Dr. Nguyen Ngoc Duy. Used by four astronomy clubs (USAC, PAsC, PAC, SEAC); its saved forecast picked the observing time at 11 of 20 logged sessions, including the HELIOS workshop.",
+      subtitle: "Open-source observing planner, advised by Dr. Nguyen Ngoc Duy. Used by four school and university astronomy clubs in Vietnam; its saved forecast picked the observing time at 11 of 20 logged sessions, including the HELIOS workshop.",
       shots: [
         I("sky-1.jpg", "SkyScore app: best observing window and hourly score"),
         I("sky-2.jpg", "SkyScore criteria and predicted seeing charts"),
@@ -809,7 +818,7 @@ export const groups = {
     kicker: "Clubs & Initiatives",
     title: "Leadership & Community",
     intro:
-      "Most of my leadership happens under the night sky: running two astronomy clubs, bringing telescopes to public events, and turning STEM into something students in rural areas can touch.",
+      "Most of my leadership has happened under the night sky: helping lead two astronomy clubs, bringing telescopes to public events, and turning STEM into something students in rural areas can touch.",
     hero: [
       I("tel-2.jpg", "A young visitor at the PAsC telescope, Math Open Day Da Lat"),
       I("tel-3.jpg", "Solar viewing at the PAsC booth, Math Open Day Da Lat"),
