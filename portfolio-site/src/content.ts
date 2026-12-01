@@ -805,11 +805,14 @@ export const details: Detail[] = [
     },
     tags: ["Applied Math", "Spherical astronomy", "3D web", "Automated tests"],
     gallery: {
-      caption: "web app",
+      caption: "web app · USAC workshop, Sep 2026",
       images: [
         I("astro-1.jpg", "AstroSphere celestial-sphere simulator"),
         I("astro-2.jpg", "The 3D celestial sphere with the horizon and celestial pole"),
         I("astro-3.jpg", "Latitude and sky-rotation controls"),
+        I("astro-ws-1.jpg", "Group photo of attendees at the USAC workshop, Sep 2026"),
+        I("astro-ws-2.jpg", "Students working at the USAC workshop"),
+        I("astro-ws-3.jpg", "USAC members with the workshop speakers"),
       ],
     },
     card: {
