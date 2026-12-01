@@ -216,7 +216,7 @@ export const details: Detail[] = [
     ],
     stats: [
       { value: "40", label: "Members" },
-      { value: "200+", label: "Workshop attendees" },
+      { value: "300+", label: "Workshop attendees" },
       { value: "15", label: "Research team", note: "Student writers" },
       { value: "7M", label: "Sponsorship", note: "VND raised" },
     ],
@@ -248,7 +248,7 @@ export const details: Detail[] = [
       ],
       stats: [
         { value: "40", label: "Members" },
-        { value: "200+", label: "Workshop attendees" },
+        { value: "300+", label: "Workshop attendees" },
       ],
       bullets: [
         "Managed a 40-member club; led a 15-student team writing astronomy research articles and organized the HELIOS workshop for 40+ high schoolers.",
