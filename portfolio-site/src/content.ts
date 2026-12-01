@@ -388,13 +388,13 @@ export const details: Detail[] = [
       "Ran \"SENSTEM\" (summer 2025), a STEM outreach campaign in Dong Thap with a hands-on science fair (water rockets, remote-controlled cars).",
       "Organized English communication classes for 100 students.",
       "Distributed 28,000,000 VND (~US$1,080) in aid, including 30 health insurance scholarships and 100+ school supply packages.",
-      "Outside summer, keep the club active by writing and posting articles for its Facebook page (3.4K followers).",
+      "Outside summer, keep the club active by writing and posting articles for its Facebook page.",
     ],
     stats: [
+      { value: "3,400+", label: "Followers", note: "Facebook fanpage" },
       { value: "100", label: "Students taught", note: "English classes" },
       { value: "28M", label: "Aid distributed", note: "VND" },
       { value: "30", label: "Health insurance", note: "Scholarships" },
-      { value: "100+", label: "Supply packages" },
     ],
     gallery: {
       caption: "SENSTEM · Dong Thap",
@@ -415,7 +415,7 @@ export const details: Detail[] = [
         I("mm-4.jpg", "Remote-controlled car activity with children"),
       ],
       stats: [
-        { value: "100", label: "Students taught English" },
+        { value: "3,400+", label: "Followers" },
         { value: "28M", label: "VND in aid" },
       ],
     },
