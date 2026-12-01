@@ -627,7 +627,7 @@ export const details: Detail[] = [
     bulletsTitle: "What I built",
     bullets: [
       "Led a 4-member team building a bilingual (VI/EN) web app and browser extension that combines ML models with rule-based checks on text, images, videos and files.",
-      "Collected and cleaned the training data, and trained the detection models with support from one teammate.",
+      "Compiled the training dataset and trained the detection models with support from one teammate.",
       "Built most of the front end of the web app; a teammate built the video analysis.",
       "Used the tool with The Promethean Flame to teach 50+ rural students to recognize scam signals.",
     ],
