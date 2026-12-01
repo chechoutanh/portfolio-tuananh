@@ -770,7 +770,7 @@ export const details: Detail[] = [
     role: "Project Lead & Orbital Computation · USAC · Feb 2026 – Present",
     title: "AstroSphere",
     intro:
-      "A browser-based 3D celestial-sphere simulator for teaching basic astronomy, built with the USAC Astronomy Club.",
+      "A browser-based 3D celestial-sphere simulator for teaching basic astronomy, built with the USAC Astronomy Club and used in 20+ of its club sessions.",
     links: [
       { label: "Web app (Vietnamese)", href: "https://astrosphere.clbtvusac.com/" },
       { label: "USAC", href: "#usac" },
@@ -788,7 +788,7 @@ export const details: Detail[] = [
     ],
     stats: [
       { value: "< 0.1°", label: "Coordinate error", note: "vs. astronomy-engine" },
-      { value: "IAU", label: "Sidereal time", note: "1982 model" },
+      { value: "20+", label: "Club sessions", note: "Used by USAC" },
       { value: "20", label: "Team", note: "Members" },
     ],
     math: {
@@ -805,13 +805,16 @@ export const details: Detail[] = [
       ],
     },
     card: {
-      subtitle: "A browser-based 3D celestial-sphere simulator for teaching basic astronomy.",
+      subtitle: "A browser-based 3D celestial-sphere simulator for teaching basic astronomy, used in 20+ USAC club sessions.",
       shots: [
         I("astro-1.jpg", "AstroSphere celestial-sphere simulator"),
         I("astro-2.jpg", "The 3D celestial sphere with the horizon and celestial pole"),
         I("astro-3.jpg", "Latitude and sky-rotation controls"),
       ],
-      stats: [{ value: "< 0.1°", label: "Coordinate error vs. astronomy-engine", note: "IAU 1982 sidereal time" }],
+      stats: [
+        { value: "20+", label: "USAC club sessions taught with it" },
+        { value: "< 0.1°", label: "Coordinate error vs. astronomy-engine", note: "IAU 1982 sidereal time" },
+      ],
     },
   },
 ];
