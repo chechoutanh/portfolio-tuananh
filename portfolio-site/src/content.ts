@@ -932,8 +932,8 @@ export const hobby = {
   ],
   skillsTitle: "Skills",
   skills: [
-    { title: "Engineering & Math", items: ["Robot kinematics", "Robot dynamics", "Control systems", "ROS", "Time-series analysis", "Multi-objective optimization"] },
-    { title: "Programming & Tools", items: ["Python", "scikit-learn", "Astropy", "Streamlit", "C++", "Java", "MATLAB/Simulink", "PyBullet", "Arduino", "Git"] },
+    { title: "Engineering & Math", items: ["Robot kinematics", "Robot dynamics", "Control systems", "ROS", "Linear algebra", "Probability & statistics", "Time-series analysis", "Multi-objective optimization"] },
+    { title: "Programming & Tools", items: ["Python", "scikit-learn", "Astropy", "Streamlit", "C++", "Java", "MATLAB/Simulink", "SolidWorks", "Fusion 360", "Onshape", "PyBullet", "Arduino", "Git"] },
     { title: "Languages & Interests", items: ["Vietnamese (native)", "English (IELTS 7.5)", "Chinese chess", "Soccer", "Table tennis"] },
   ],
   volunteerTitle: "Volunteer Work",
