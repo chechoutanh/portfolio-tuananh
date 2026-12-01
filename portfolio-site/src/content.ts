@@ -795,6 +795,13 @@ export const details: Detail[] = [
       label: "Applied Math",
       text: "Spherical trigonometry and coordinate rotations turned into code, with every result checked numerically against a reference library to under 0.1°.",
     },
+    impact: {
+      title: "Impact",
+      bullets: [
+        "Introduced to the public at a USAC talk show.",
+        "Now used in USAC's own classes to teach how the sky moves with time and latitude.",
+      ],
+    },
     tags: ["Applied Math", "Spherical astronomy", "3D web", "Automated tests"],
     gallery: {
       caption: "web app",
