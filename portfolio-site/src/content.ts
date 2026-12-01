@@ -263,7 +263,7 @@ export const details: Detail[] = [
     role: "Vice President (Jan – Sep 2025) → AstroSphere Project Lead",
     title: "USAC Astronomy Club",
     intro:
-      "The University of Science astronomy club, with 24,000+ followers. I was Vice President from Jan to Sep 2025. I have since stepped back from day-to-day club work to lead the club's AstroSphere project.",
+      "The University of Science astronomy club, with 70 members and 24,000+ followers. I was Vice President from Jan to Sep 2025. I have since stepped back from day-to-day club work to lead the club's AstroSphere project.",
     links: [
       { label: "Fanpage", href: "https://www.facebook.com/clbusac" },
       { label: "AstroSphere", href: "#astrosphere" },
@@ -308,7 +308,7 @@ export const details: Detail[] = [
       ],
     },
     card: {
-      subtitle: "University of Science astronomy club, 24,000+ followers",
+      subtitle: "University of Science astronomy club, 70 members and 24,000+ followers",
       shots: [
         I("usac-3.jpg", "Community Astronomy Week group photo"),
         I("usac-10.jpg", "The USAC club telescope set up for a public observing session"),
