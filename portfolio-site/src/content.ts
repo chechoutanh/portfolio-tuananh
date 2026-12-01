@@ -181,6 +181,8 @@ export type Detail = {
   bullets: string[];
   stats: Stat[];
   math?: { label: string; text: string };
+  /** Optional "Impact" section on the detail page */
+  impact?: { title: string; bullets: string[] };
   tags?: string[];
   gallery: { caption: string; images: Img[] };
   /** Shown on the Leadership / Projects list pages */
@@ -675,6 +677,15 @@ export const details: Detail[] = [
     math: {
       label: "Applied Math",
       text: "Framed \"when should we observe?\" as a multi-objective optimization: a Pareto front instead of one fixed weighting, stress-tested against 500 random weight sets.",
+    },
+    impact: {
+      title: "Impact on users",
+      bullets: [
+        "Used by four astronomy clubs (USAC, PAsC, PAC at Huynh Man Dat High School, SEAC at IU) across 30+ observing sessions.",
+        "At 11 of the 20 logged sessions, the saved SkyScore forecast set the observing time, including the HELIOS workshop.",
+        "Events it helped plan reached 1,200+ club participants and 10,000+ event attendances (organisers' estimates; not all of it is due to SkyScore).",
+        "Each session is logged in the app with photos and a link to the club's post.",
+      ],
     },
     tags: ["Applied Math", "Astropy", "Streamlit", "Optimization", "Machine learning"],
     gallery: {

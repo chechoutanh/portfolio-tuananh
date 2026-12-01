@@ -71,6 +71,17 @@ export function DetailPage({ slug }: { slug: string }) {
         </div>
       </section>
 
+      {d.impact && (
+        <Card className="reveal flex flex-col gap-5 p-6 md:p-8">
+          <h2 className="text-headline-md">{d.impact.title}</h2>
+          <ul className="grid list-disc gap-3 pl-5 text-muted-foreground marker:text-primary">
+            {d.impact.bullets.map((b, i) => (
+              <li key={i}>{b}</li>
+            ))}
+          </ul>
+        </Card>
+      )}
+
       <section>
         <PhotoGrid
           images={d.gallery.images}
