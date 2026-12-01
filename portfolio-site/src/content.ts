@@ -107,14 +107,14 @@ export const home = {
         value: "5",
         valueLabel: "Clubs & initiatives",
         title: "Leadership",
-        text: "Two astronomy clubs, an e-waste and solar-energy initiative, a STEM outreach club, and The Promethean Flame, the tutoring project I co-founded.",
+        text: "Two astronomy clubs, The Promethean Flame (the tutoring project I co-founded), a STEM outreach club, and an e-waste and solar-energy initiative.",
       },
       {
         href: "#projects",
         value: "5",
         valueLabel: "Engineering projects",
         title: "Projects",
-        text: "A detector for worn robot-arm joints tested on a real industrial arm, an observing planner used by four astronomy clubs, a homemade telescope, an anti-scam AI and a 3D sky simulator.",
+        text: "A detector for worn robot-arm joints tested on a real industrial arm, an observing planner used by four astronomy clubs, an anti-scam AI, a homemade telescope and a 3D sky simulator.",
       },
       {
         href: "#internship",
@@ -502,15 +502,15 @@ export const details: Detail[] = [
     bulletsTitle: "How it works",
     bullets: [
       "The idea: a worn joint needs more force to move. I built a robot-arm simulator that adds this extra friction to any joint, and a detector that watches only two signals the controller already records.",
-      "In simulation it caught every faulty run (32 of 32) and found the right joint in 30. A simple threshold check caught only half.",
-      "It failed on faster, heavier motions it had never seen. Adding the arm's equations of motion as inputs fixed it (40 of 40), and the fix also worked on a 7-joint industrial arm model.",
-      "On a real Yaskawa robot, models trained only in simulation failed. A model trained on 80 real recordings caught 12 of 12 faulty runs; the test set is small, so this is a first result.",
+      "In simulation it caught every faulty run (32 of 32) with no false alarm on any of 16 healthy runs, and found the right joint in 30. A simple threshold check caught only half.",
+      "It failed on faster, heavier motions it had never seen. Adding the arm's equations of motion as inputs fixed it: 40 of 40 caught, false alarms down from 4.7 to 0.08 per minute. The fix also worked on a 7-joint industrial arm model.",
+      "On a real Yaskawa robot, models trained only in simulation failed. A model trained on 80 real recordings caught 12 of 12 faulty runs, with a false alarm on 1 of 6 healthy runs; the test set is small, so this is a first result.",
       "Started during my internship with industrial robot arms at HCMUT.",
     ],
     stats: [
-      { value: "32/32", label: "Faulty runs caught", note: "In simulation; simple check: 16/32" },
-      { value: "40/40", label: "After the physics fix", note: "Harder, unseen motions; before: 26/40" },
-      { value: "12/12", label: "On a real Yaskawa arm", note: "Faulty runs caught; small test set" },
+      { value: "32/32", label: "Faulty runs caught", note: "In simulation; 0 false alarms on 16 healthy runs" },
+      { value: "40/40", label: "After the physics fix", note: "Unseen motions; false alarms 4.7 → 0.08/min" },
+      { value: "12/12", label: "On a real Yaskawa arm", note: "False alarm on 1 of 6 healthy runs; small test set" },
     ],
     impact: {
       title: "Impact",
@@ -544,8 +544,8 @@ export const details: Detail[] = [
         I("jg-4.jpg", "How a joint fault shows up inside the physics"),
       ],
       stats: [
-        { value: "32/32", label: "Faulty runs caught in simulation", note: "Simple check: 16/32" },
-        { value: "12/12", label: "On a real Yaskawa arm", note: "Small test set" },
+        { value: "32/32", label: "Faulty runs caught in simulation", note: "No false alarms on healthy runs" },
+        { value: "12/12", label: "On a real Yaskawa arm", note: "1 of 6 healthy runs falsely alarmed" },
       ],
     },
   },
@@ -566,13 +566,13 @@ export const details: Detail[] = [
     bullets: [
       "Designed and built a 70 mm, f/10 achromatic refractor, calculating optical lengths to fabricate the PVC tube assembly and limit chromatic aberration.",
       "Started from rough design drawings in Sep 2025; began the build in Dec 2025.",
-      "Reached 20x magnification with available components and a mount borrowed from another club.",
+      "Reaches up to 50x magnification with a 14 mm eyepiece, on a mount borrowed from another club.",
       "Main instrument at PAsC events, letting 300+ attendees safely view the Sun through a solar filter.",
     ],
     stats: [
       { value: "70 mm", label: "Aperture" },
       { value: "f/10", label: "Focal ratio", note: "700 mm focal length" },
-      { value: "20x", label: "Magnification" },
+      { value: "50x", label: "Magnification", note: "14 mm eyepiece" },
       { value: "300+", label: "Solar viewers" },
     ],
     math: {
@@ -687,11 +687,11 @@ export const details: Detail[] = [
     bullets: [
       "Scores every hour on target altitude, moonlight, cloud cover and seeing, using Astropy and Open-Meteo forecasts.",
       "Multi-objective optimization: best consecutive-hour window search, Pareto-front analysis, and a 500-weight-set robustness check.",
-      "Tested on 20 real observing nights against archived forecasts: cloud error 3.1% vs. 23.3% for a climatology baseline; seeing rank correlation 0.95 (by-eye observer logs, small sample).",
+      "Checked on 20 real observing nights: the cloud forecast it uses (Open-Meteo) was within 3.1 points of observers' cloud estimates, vs. 23.3 for guessing the average; its seeing ranking matched observers' (correlation 0.95). Small sample, judged by eye.",
       "Random Forest seeing predictor, openly trained on physics-based proxy labels; bilingual Streamlit app with 21 pytest tests.",
     ],
     stats: [
-      { value: "3.1%", label: "Cloud-forecast error", note: "20 real nights; baseline 23.3%" },
+      { value: "3.1 pts", label: "Cloud-forecast error", note: "Open-Meteo vs. 20 logged nights; average-guess: 23.3" },
       { value: "11 / 20", label: "Sessions planned", note: "Logged sessions timed with SkyScore" },
       { value: "4", label: "Criteria", note: "Altitude, Moon, cloud, seeing" },
     ],
@@ -759,7 +759,7 @@ export const details: Detail[] = [
         I("sky-3.jpg", "SkyScore README: pipeline and mathematical model"),
       ],
       stats: [
-        { value: "3.1%", label: "Cloud-forecast error on 20 real nights", note: "Baseline 23.3%" },
+        { value: "0.95", label: "Seeing rank correlation on 20 real nights", note: "Vs. observers' by-eye ratings" },
         { value: "11 / 20", label: "Logged sessions planned with SkyScore" },
       ],
     },
@@ -828,7 +828,7 @@ export const groups = {
       I("tel-3.jpg", "Solar viewing at the PAsC booth, Math Open Day Da Lat"),
       I("senstem-fair.jpg", "SENSTEM science fair game in Dong Thap"),
     ],
-    order: ["pasc", "usac", "solar-pulse-hub", "mathmarvel", "promethean-flame"],
+    order: ["usac", "promethean-flame", "pasc", "mathmarvel", "solar-pulse-hub"],
     backLabel: "Leadership",
   },
   projects: {
@@ -842,7 +842,7 @@ export const groups = {
       I("dtel-1.jpg", "The homemade D70F700 refractor on its tripod"),
       I("sky-1.jpg", "SkyScore observing planner"),
     ],
-    order: ["skyscore", "jointguard", "telescope", "scam-shield", "astrosphere"],
+    order: ["jointguard", "skyscore", "scam-shield", "telescope", "astrosphere"],
     backLabel: "Projects",
   },
 } as const;
