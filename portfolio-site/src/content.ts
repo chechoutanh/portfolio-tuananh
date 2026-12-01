@@ -194,10 +194,10 @@ export const details: Detail[] = [
   {
     slug: "pasc",
     group: "leadership",
-    role: "Vice President · Sep 2025 – Sep 2026",
+    role: "Vice President · Sep 2025 – Present",
     title: "PAsC Astronomy Club",
     intro:
-      "The astronomy club of VNU-HCM High School for the Gifted. A long-time member, I served as Vice President for the 2025–2026 term, helping run its 40 members, a student research team, and public workshops that put telescopes in front of hundreds of people.",
+      "The astronomy club of VNU-HCM High School for the Gifted. A long-time member, I have been Vice President since Sep 2025, helping run its 40 members, a student research team, and public workshops that put telescopes in front of hundreds of people.",
     links: [
       { label: "Fanpage", href: "https://www.facebook.com/ptnkastronomyclub" },
       { label: "HELIOS", href: "https://drive.google.com/drive/folders/1c2HT-epBzwCxnD8LMttI07JGfefEfmVu" },
