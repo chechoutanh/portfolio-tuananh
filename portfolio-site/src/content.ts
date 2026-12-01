@@ -868,7 +868,7 @@ export const internship = {
       title: "Engineering Intern · HCMUT Control & Automation Lab",
       org: "Ho Chi Minh City University of Technology; advised by Dr. Nguyen Vinh Hao.",
       bullets: [
-        "Built a C++/Python GUI for industrial robot control, improving real-time joint telemetry streaming and UI latency.",
+        "Built a C++/Python GUI for industrial robot control, now used by the lab; cut real-time joint telemetry lag from about 300 ms to 15–40 ms.",
         "Modeled control loops and robot dynamics in MATLAB/Simulink; programmed ROS-based mobile robots (Arduino, sensor fusion) and tested obstacle avoidance and motor response on hardware.",
         "This work with industrial arms led to my independent project, JointGuard AI.",
       ],
