@@ -180,6 +180,8 @@ export type Detail = {
   bulletsTitle: string;
   bullets: string[];
   stats: Stat[];
+  /** Shown beside the bullets, under the stat tiles. */
+  impact?: string[];
   math?: { label: string; text: string };
   /** Optional "Impact" section on the detail page */
   impact?: { title: string; bullets: string[] };
@@ -505,6 +507,14 @@ export const details: Detail[] = [
       { value: "32/32", label: "Faulty runs caught", note: "In simulation; simple check: 16/32" },
       { value: "40/40", label: "After the physics fix", note: "Harder, unseen motions; before: 26/40" },
       { value: "12/12", label: "On a real Yaskawa arm", note: "Faulty runs caught; small test set" },
+    ],
+    impact: [
+      "No extra sensors: the detector reads only joint torque and tracking error, signals a robot controller already records, so early friction warnings cost no new hardware.",
+      "An honest sim-to-real result: models trained only in simulation failed on real Yaskawa data, which shows where simulation alone is not enough and why real recordings are needed.",
+      "Approved by Dr. Nguyen Vinh Hao (HCMUT) to move beyond simulation and test the method on a real robot arm with real data.",
+      "Open and checkable: code, 41 automated tests, the technical report and both demos are public under MIT, so others can inspect the method and build on it.",
+      "A small model by design: it lays a tested foundation for applying the method more widely and scaling it up to larger models.",
+      "Ongoing development: the results on this page will be updated as the work continues.",
     ],
     math: {
       label: "Mechanical Engineering · Applied Math",
