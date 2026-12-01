@@ -477,7 +477,7 @@ export const details: Detail[] = [
     role: "Independent Researcher · Jan 2026 – Present",
     title: "JointGuard AI",
     intro:
-      "An open-source simulation study: can control signals alone reveal rising joint friction in robot arms? Advised by Dr. Nguyen Vinh Hao (HCMUT) and M.Sc. Phung Van Hung (VNU-HCM High School for the Gifted).",
+      "An open-source study, developed in simulation and now tested on first real-arm recordings: can control signals alone reveal rising joint friction in robot arms? Advised by Dr. Nguyen Vinh Hao (HCMUT) and M.Sc. Phung Van Hung (VNU-HCM High School for the Gifted).",
     links: [
       { label: "GitHub", href: "https://github.com/chechoutanh/JointGuard-AI" },
       { label: "Project page", href: "https://jointguardaii.vercel.app/" },
@@ -489,23 +489,26 @@ export const details: Detail[] = [
     ],
     bulletsTitle: "How it works",
     bullets: [
-      "Built a physics-based robot-arm simulator and fault-injection framework using only torque and tracking error.",
+      "Built a physics-based robot-arm simulator and fault-injection framework, and a detector that uses only joint torque and tracking error.",
       "Random Forest detector under a leakage-free protocol: caught 32/32 faulty test runs (0.21 false alarms/min) vs. 16/32 for an error-threshold baseline; identified the faulty joint in 30/32.",
       "Diagnosed its failure on held-out heavier, faster conditions (26/40 faults caught, 3.9 false alarms/min) and fixed it with physics-residual features from the equations of motion: on a fresh stress set, 40/40 faults caught at 0.08 false alarms/min.",
-      "Released open source (MIT) with 37 automated tests, a technical report, a desktop demo and a web demo.",
+      "Extended the physics rule from 2 to 7 joints on a simulated KUKA LBR iiwa (only the alarm threshold re-chosen on validation): 42/42 faults caught on a held-out heavier, faster set, at 0.85 false alarms/min vs. 17/42 for a tracking-error baseline.",
+      "Tested on 80 real recordings from the L and U axes of a Yaskawa arm: models trained only in simulation did not transfer (false alarms on every healthy run), while a Random Forest trained on the real data caught 12/12 faulty test runs at 0.75 false alarms/min. Small test set; diagnosis not yet tested on real data.",
+      "Released open source (MIT) with 41 automated tests, a technical report, a desktop demo and a web demo.",
       "Grew out of my internship with industrial robot arms at HCMUT.",
     ],
     stats: [
-      { value: "32/32", label: "Faulty runs caught", note: "In-range test set; baseline 16/32" },
+      { value: "32/32", label: "Faulty runs caught", note: "Simulation, in-range test set; baseline 16/32" },
       { value: "30/32", label: "Faulty joint found", note: "Test runs" },
       { value: "0.21", label: "False alarms", note: "Per healthy minute, test set" },
       { value: "0.08", label: "After the physics fix", note: "False alarms/min on a fresh stress set (was 4.7)" },
+      { value: "12/12", label: "Faults caught on real Yaskawa data", note: "Trained on real runs; 0.75 false alarms/min" },
     ],
     math: {
       label: "Mechanical Engineering · Applied Math",
       text: "Modeled the arm from its equations of motion, with a joint fault represented as extra friction torque; then treated detection as a statistics problem, trading missed faults against false alarms per minute.",
     },
-    tags: ["Mechanical Eng.", "Applied Math", "Python", "NumPy · SciPy", "scikit-learn", "Robot dynamics"],
+    tags: ["Mechanical Eng.", "Applied Math", "Python", "NumPy · SciPy", "scikit-learn", "Robot dynamics", "Real robot data"],
     gallery: {
       caption: "project page · simulator",
       images: [
