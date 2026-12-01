@@ -100,7 +100,7 @@ export const home = {
         value: "6",
         valueLabel: "Medals & awards",
         title: "Achievements",
-        text: "Gold at STEMCO Physics, 4th of 100 teams at RMIT Tech Camp 2026, and olympiad medals in mathematics.",
+        text: "4th of 100 teams at RMIT Tech Camp 2026 with our anti-scam AI, plus olympiad medals in physics and mathematics.",
       },
       {
         href: "#leadership",
@@ -140,7 +140,7 @@ export const achievements = {
   kicker: "Honors & Awards",
   title: "Achievements & Recognition",
   intro:
-    "Competitions in physics, mathematics and innovation, from international olympiads to a national tech camp where our team built an AI tool against online scams.",
+    "4th of 100 teams at RMIT Tech Camp 2026, a national innovation competition, with an AI tool our team built against online scams; plus olympiad medals in physics and mathematics.",
   hero: [
     I("rmit-tech-camp.jpg", "RMIT Tech Camp 2026 4th place certificate"),
     I("stemco-gold.jpg", "STEMCO Physics gold certificate"),
