@@ -687,7 +687,7 @@ export const details: Detail[] = [
       bullets: [
         "Used by four astronomy clubs (USAC, PAsC, PAC at Huynh Man Dat High School, SEAC at IU) across 30+ observing sessions.",
         "At 11 of the 20 logged sessions, the saved SkyScore forecast set the observing time, including the HELIOS workshop.",
-        "Events it helped plan reached 1,200+ club participants and 10,000+ event attendances (organisers' estimates; not all of it is due to SkyScore).",
+        "Across those 30+ sessions in 16 places, the clubs directly reached 1,223+ people. Many sessions were booths at larger public events, whose total attendance was 10,321+ by organisers' estimates; not all of this reach is due to SkyScore.",
         "Each session is logged in the app with photos and a link to the club's post.",
       ],
     },
