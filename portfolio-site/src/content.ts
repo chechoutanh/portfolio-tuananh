@@ -194,10 +194,10 @@ export const details: Detail[] = [
   {
     slug: "pasc",
     group: "leadership",
-    role: "Vice President · Sep 2025 – Sep 2026",
+    role: "Vice President · Sep 2025 – Present",
     title: "PAsC Astronomy Club",
     intro:
-      "The astronomy club of VNU-HCM High School for the Gifted. A long-time member, I served as Vice President for the 2025–2026 term, helping run its 40 members, a student research team, and public workshops that put telescopes in front of hundreds of people.",
+      "The astronomy club of VNU-HCM High School for the Gifted. A long-time member, I have been Vice President since Sep 2025, helping run its 40 members, a student research team, and public workshops that put telescopes in front of hundreds of people.",
     links: [
       { label: "Fanpage", href: "https://www.facebook.com/ptnkastronomyclub" },
       { label: "HELIOS", href: "https://drive.google.com/drive/folders/1c2HT-epBzwCxnD8LMttI07JGfefEfmVu" },
@@ -770,7 +770,7 @@ export const details: Detail[] = [
     role: "Project Lead & Orbital Computation · USAC · Feb 2026 – Present",
     title: "AstroSphere",
     intro:
-      "A browser-based 3D celestial-sphere simulator for teaching basic astronomy, built with the USAC Astronomy Club.",
+      "A browser-based 3D celestial-sphere simulator for teaching basic astronomy, built with the USAC Astronomy Club and used in 20+ of its club sessions.",
     links: [
       { label: "Web app (Vietnamese)", href: "https://astrosphere.clbtvusac.com/" },
       { label: "Workshop post", href: "https://www.facebook.com/share/p/18uPBnU2va/" },
@@ -789,7 +789,7 @@ export const details: Detail[] = [
     ],
     stats: [
       { value: "< 0.1°", label: "Coordinate error", note: "vs. astronomy-engine" },
-      { value: "IAU", label: "Sidereal time", note: "1982 model" },
+      { value: "20+", label: "Club sessions", note: "Used by USAC" },
       { value: "20", label: "Team", note: "Members" },
     ],
     math: {
@@ -813,13 +813,16 @@ export const details: Detail[] = [
       ],
     },
     card: {
-      subtitle: "A browser-based 3D celestial-sphere simulator for teaching basic astronomy.",
+      subtitle: "A browser-based 3D celestial-sphere simulator for teaching basic astronomy, used in 20+ USAC club sessions.",
       shots: [
         I("astro-1.jpg", "AstroSphere celestial-sphere simulator"),
         I("astro-2.jpg", "The 3D celestial sphere with the horizon and celestial pole"),
         I("astro-3.jpg", "Latitude and sky-rotation controls"),
       ],
-      stats: [{ value: "< 0.1°", label: "Coordinate error vs. astronomy-engine", note: "IAU 1982 sidereal time" }],
+      stats: [
+        { value: "20+", label: "USAC club sessions taught with it" },
+        { value: "< 0.1°", label: "Coordinate error vs. astronomy-engine", note: "IAU 1982 sidereal time" },
+      ],
     },
   },
 ];
@@ -873,7 +876,7 @@ export const internship = {
       title: "Engineering Intern · HCMUT Control & Automation Lab",
       org: "Ho Chi Minh City University of Technology; advised by Dr. Nguyen Vinh Hao.",
       bullets: [
-        "Built a C++/Python GUI for industrial robot control, improving real-time joint telemetry streaming and UI latency.",
+        "Built a C++/Python GUI for industrial robot control, now used by the lab; cut real-time joint telemetry lag from about 300 ms to 15–40 ms.",
         "Modeled control loops and robot dynamics in MATLAB/Simulink; programmed ROS-based mobile robots (Arduino, sensor fusion) and tested obstacle avoidance and motor response on hardware.",
         "This work with industrial arms led to my independent project, JointGuard AI.",
       ],
