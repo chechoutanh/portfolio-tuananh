@@ -40,7 +40,7 @@ export const nav = [
 export const home = {
   tag: "Mechanical Engineering · Applied Math",
   title: "Nguyen Minh Tuan Anh",
-  lede: "A high school student from Ho Chi Minh City (Class of 2027) who uses applied math to model and build things: a simulated robot-arm fault detector, a homemade telescope, an observing planner. I also teach STEM to students in rural Vietnam.",
+  lede: "A high school student from Ho Chi Minh City (Class of 2027) who uses applied math to model and build things: a robot-arm fault detector tested on a real industrial arm, a homemade telescope, an observing planner. I also teach STEM to students in rural Vietnam.",
   portrait: I("portrait.jpg", "Nguyen Minh Tuan Anh"),
   education: {
     title: "Education",
@@ -388,13 +388,13 @@ export const details: Detail[] = [
       "Ran \"SENSTEM\" (summer 2025), a STEM outreach campaign in Dong Thap with a hands-on science fair (water rockets, remote-controlled cars).",
       "Organized English communication classes for 100 students.",
       "Distributed 28,000,000 VND (~US$1,080) in aid, including 30 health insurance scholarships and 100+ school supply packages.",
-      "Outside summer, keep the club active by writing and posting its articles.",
+      "Outside summer, keep the club active by writing and posting articles for its Facebook page.",
     ],
     stats: [
+      { value: "3,400+", label: "Followers", note: "Facebook fanpage" },
       { value: "100", label: "Students taught", note: "English classes" },
       { value: "28M", label: "Aid distributed", note: "VND" },
       { value: "30", label: "Health insurance", note: "Scholarships" },
-      { value: "100+", label: "Supply packages" },
     ],
     gallery: {
       caption: "SENSTEM · Dong Thap",
@@ -415,7 +415,7 @@ export const details: Detail[] = [
         I("mm-4.jpg", "Remote-controlled car activity with children"),
       ],
       stats: [
-        { value: "100", label: "Students taught English" },
+        { value: "3,400+", label: "Followers" },
         { value: "28M", label: "VND in aid" },
       ],
     },
@@ -438,7 +438,7 @@ export const details: Detail[] = [
       I("dong-thap-trip.jpg", "Group photo with students on the Dong Thap teaching trip"),
       I("thanh-nien-article.jpg", "Team at Thanh Nien Newspaper"),
     ],
-    bulletsTitle: "What we did",
+    bulletsTitle: "What I did",
     bullets: [
       "Grew a 40+ member tutoring club and led a 10-member team teaching Math, Physics and Chemistry to 50+ students.",
       "Ran a one-week teaching trip to Dong Thap with MathMarvel.",
