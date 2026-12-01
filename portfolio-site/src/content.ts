@@ -481,7 +481,7 @@ export const details: Detail[] = [
     role: "Independent Researcher · Jan 2026 – Present",
     title: "JointGuard AI",
     intro:
-      "Can a robot arm tell that one of its joints is wearing out, using only the signals its controller already measures? An open-source study, built in simulation and now tested on a real industrial arm. Advised by Dr. Nguyen Vinh Hao (Ho Chi Minh City University of Technology, HCMUT) and M.Sc. Phung Van Hung (VNU-HCM High School for the Gifted).",
+      "Can a robot arm tell that one of its joints is wearing out, using only signals it already measures? Built in simulation, now tested on a real industrial arm. Advised by Dr. Nguyen Vinh Hao (Ho Chi Minh City University of Technology, HCMUT) and M.Sc. Phung Van Hung (VNU-HCM High School for the Gifted).",
     links: [
       { label: "GitHub", href: "https://github.com/chechoutanh/JointGuard-AI" },
       { label: "Project page", href: "https://jointguardaii.vercel.app/" },
@@ -493,13 +493,11 @@ export const details: Detail[] = [
     ],
     bulletsTitle: "How it works",
     bullets: [
-      "Built a physics-based robot-arm simulator that can add wear (extra friction) to any joint, and a machine-learning detector that only uses two signals the controller already has: joint torque and tracking error.",
-      "In simulation it caught all 32 faulty test runs (a simple error-threshold check caught 16) and pointed to the right joint in 30, with about one false alarm per 5 minutes of healthy running.",
-      "On heavier, faster motions it had never seen, it broke down: 26 of 40 faults caught and frequent false alarms. I fixed this by adding features computed from the arm's equations of motion; on a new set of hard motions it then caught 40 of 40, with about one false alarm per 12 minutes.",
-      "The same physics-based approach scaled from a 2-joint arm to a 7-joint KUKA LBR iiwa in simulation: 42 of 42 faults caught, vs. 17 for the simple check.",
-      "On 80 real recordings from a Yaskawa industrial arm, models trained only in simulation failed (false alarms on every healthy run). A model trained on the real data caught 12 of 12 faulty runs, but the test set is small and finding the faulty joint is not yet tested on real data.",
-      "Open source (MIT) with 41 automated tests, a technical report, and desktop and web demos.",
-      "Grew out of my internship with industrial robot arms at HCMUT.",
+      "The idea: a worn joint needs more force to move. I built a robot-arm simulator that adds this extra friction to any joint, and a detector that watches only two signals the controller already records.",
+      "In simulation it caught every faulty run (32 of 32) and found the right joint in 30. A simple threshold check caught only half.",
+      "It failed on faster, heavier motions it had never seen. Adding the arm's equations of motion as inputs fixed it (40 of 40), and the fix also worked on a 7-joint industrial arm model.",
+      "On a real Yaskawa robot, models trained only in simulation failed. A model trained on 80 real recordings caught 12 of 12 faulty runs; the test set is small, so this is a first result.",
+      "Started during my internship with industrial robot arms at HCMUT.",
     ],
     stats: [
       { value: "32/32", label: "Faulty runs caught", note: "In simulation; simple check: 16/32" },
@@ -509,12 +507,10 @@ export const details: Detail[] = [
     impact: {
       title: "Impact",
       bullets: [
-        "No extra sensors: the detector reads only joint torque and tracking error, signals a robot controller already records, so early friction warnings cost no new hardware.",
-        "An honest sim-to-real result: models trained only in simulation failed on real Yaskawa data, which shows where simulation alone is not enough and why real recordings are needed.",
-        "Approved by Dr. Nguyen Vinh Hao (HCMUT) to move beyond simulation and test the method on a real robot arm with real data.",
-        "Open and checkable: code, 41 automated tests, the technical report and both demos are public under MIT, so others can inspect the method and build on it.",
-        "A small model by design: it lays a tested foundation for applying the method more widely and scaling it up to larger models.",
-        "Ongoing development: the results on this page will be updated as the work continues.",
+        "No new hardware: early wear warnings from signals a robot controller already records.",
+        "Showed where simulation is not enough: real recordings are needed before trusting the method on a real arm.",
+        "My advisor, Dr. Nguyen Vinh Hao, approved moving the work from simulation to a real robot arm.",
+        "Open and checkable: code, 41 automated tests, a technical report and two demos, public under MIT. Work is ongoing.",
       ],
     },
     math: {
