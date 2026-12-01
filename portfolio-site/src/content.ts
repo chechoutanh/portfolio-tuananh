@@ -282,9 +282,9 @@ export const details: Detail[] = [
     ],
     stats: [
       { value: "24,000+", label: "Followers" },
-      { value: "15+", label: "Events co-coordinated", note: "6,000+ participants" },
+      { value: "15+", label: "Events co-coordinated" },
+      { value: "6,000+", label: "Event participants" },
       { value: "500+", label: "Stargazing participants" },
-      { value: "33", label: "Partner companies", note: "Student–Enterprise Day 2025" },
     ],
     gallery: {
       caption: "talk shows · stargazing nights · school exchanges",
