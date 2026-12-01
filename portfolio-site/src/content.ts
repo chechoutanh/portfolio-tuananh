@@ -180,6 +180,8 @@ export type Detail = {
   bulletsTitle: string;
   bullets: string[];
   stats: Stat[];
+  /** Shown beside the bullets, under the stat tiles. */
+  impact?: string[];
   math?: { label: string; text: string };
   tags?: string[];
   gallery: { caption: string; images: Img[] };
@@ -503,6 +505,11 @@ export const details: Detail[] = [
       { value: "0.21", label: "False alarms", note: "Per healthy minute, test set" },
       { value: "0.08", label: "After the physics fix", note: "False alarms/min on a fresh stress set (was 4.7)" },
       { value: "12/12", label: "Faults caught on real Yaskawa data", note: "Trained on real runs; 0.75 false alarms/min" },
+    ],
+    impact: [
+      "No extra sensors: the detector reads only joint torque and tracking error, signals a robot controller already records, so early friction warnings cost no new hardware.",
+      "An honest sim-to-real result: models trained only in simulation failed on real Yaskawa data, which shows where simulation alone is not enough and why real recordings are needed.",
+      "Open and checkable: code, 41 automated tests, the technical report and both demos are public under MIT, so others can inspect the method and build on it.",
     ],
     math: {
       label: "Mechanical Engineering · Applied Math",

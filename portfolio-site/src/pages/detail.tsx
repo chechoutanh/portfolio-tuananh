@@ -66,8 +66,18 @@ export function DetailPage({ slug }: { slug: string }) {
             </div>
           )}
         </Card>
-        <div className="reveal" style={{ ["--reveal-delay" as string]: "100ms" }}>
+        <div className="reveal flex flex-col gap-6" style={{ ["--reveal-delay" as string]: "100ms" }}>
           <StatGrid stats={d.stats} min="9.5rem" />
+          {d.impact && (
+            <Card className="flex flex-col gap-4 p-6">
+              <h2 className="text-headline-sm">Impact</h2>
+              <ul className="grid list-disc gap-3 pl-5 text-sm text-muted-foreground marker:text-primary">
+                {d.impact.map((b, i) => (
+                  <li key={i}>{b}</li>
+                ))}
+              </ul>
+            </Card>
+          )}
         </div>
       </section>
 
