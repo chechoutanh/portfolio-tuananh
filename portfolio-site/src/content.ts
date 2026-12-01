@@ -184,7 +184,7 @@ export type Detail = {
   /** Optional "Impact" section on the detail page */
   impact?: { title: string; bullets: string[] };
   tags?: string[];
-  gallery: { caption: string; images: Img[] };
+  gallery: { title?: string; caption: string; images: Img[] };
   /** Shown on the Leadership / Projects list pages */
   card: { subtitle?: string; shots: Img[]; stats: Stat[]; bullets?: string[] };
 };
@@ -693,11 +693,9 @@ export const details: Detail[] = [
     },
     tags: ["Applied Math", "Astropy", "Streamlit", "Optimization", "Machine learning"],
     gallery: {
-      caption: "app · README · sessions planned with SkyScore",
+      title: "Applied Sessions",
+      caption: "observing sessions planned with SkyScore",
       images: [
-        I("sky-1.jpg", "SkyScore app: best observing window and hourly score"),
-        I("sky-2.jpg", "SkyScore criteria and predicted seeing charts"),
-        I("sky-3.jpg", "SkyScore README: pipeline and mathematical model"),
         I("sky-ev-01.jpg", "Spreading astronomy in An Giang"),
         I("sky-ev-02.jpg", "Spreading astronomy in An Giang"),
         I("sky-ev-03.jpg", "PAC stargazing meetup for the planetary parade, Rach Gia 2026"),

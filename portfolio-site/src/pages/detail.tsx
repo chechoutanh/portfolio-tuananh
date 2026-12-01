@@ -86,7 +86,7 @@ export function DetailPage({ slug }: { slug: string }) {
         <PhotoGrid
           images={d.gallery.images}
           grid="grid-cols-2 md:grid-cols-3 lg:grid-cols-4"
-          title={<Heading title="Gallery" refText={d.gallery.caption} className="mb-2" />}
+          title={<Heading title={d.gallery.title ?? "Gallery"} refText={d.gallery.caption} className="mb-2" />}
         />
       </section>
 
