@@ -278,7 +278,7 @@ export const details: Detail[] = [
       "As Vice President, co-coordinated 15+ events with 6,000+ participants in total, including talk shows, school exchanges and stargazing and Moon-observing nights that drew 500+ people.",
       "Booth highlights: the 2025 Space Science Festival (solar observing for hundreds of visitors) and 2025 Student–Enterprise Day alongside 33 companies.",
       "Supported the club's academic articles and shared telescopes and mounts with PAsC.",
-      "Now focus only on AstroSphere, leading its orbital computation team, with less time in other club activities.",
+      "Now focus only on AstroSphere, leading its 20-member project team, with less time in other club activities.",
     ],
     stats: [
       { value: "24,000+", label: "Followers" },
@@ -626,7 +626,9 @@ export const details: Detail[] = [
     ],
     bulletsTitle: "What I built",
     bullets: [
-      "Led development in a 4-member team: a bilingual (VI/EN) web app and browser extension combining ML models with rule-based checks on text, images, videos and files.",
+      "Led a 4-member team building a bilingual (VI/EN) web app and browser extension that combines ML models with rule-based checks on text, images, videos and files.",
+      "Compiled the training dataset and trained the detection models with support from one teammate.",
+      "Built most of the front end of the web app; a teammate built the video analysis.",
       "Used the tool with The Promethean Flame to teach 50+ rural students to recognize scam signals.",
     ],
     stats: [
@@ -765,7 +767,7 @@ export const details: Detail[] = [
   {
     slug: "astrosphere",
     group: "projects",
-    role: "Orbital Computation Lead · USAC · Feb 2026 – Present",
+    role: "Project Lead & Orbital Computation · USAC · Feb 2026 – Present",
     title: "AstroSphere",
     intro:
       "A browser-based 3D celestial-sphere simulator for teaching basic astronomy, built with the USAC Astronomy Club.",
@@ -780,12 +782,14 @@ export const details: Detail[] = [
     ],
     bulletsTitle: "What I led",
     bullets: [
-      "Led the team computing sidereal time and equatorial–horizontal coordinate transformations, showing how the sky's motion depends on latitude.",
+      "Lead the 20-member project team; a teammate owns the 3D interface.",
+      "Own the computation core: sidereal time and equatorial–horizontal coordinate transformations, showing how the sky's motion depends on latitude.",
       "Validated every transformation automatically against the astronomy-engine library (error < 0.1°); documented the model's limits (J2000.0 epoch; no precession, nutation or refraction).",
     ],
     stats: [
       { value: "< 0.1°", label: "Coordinate error", note: "vs. astronomy-engine" },
       { value: "IAU", label: "Sidereal time", note: "1982 model" },
+      { value: "20", label: "Team", note: "Members" },
     ],
     math: {
       label: "Applied Math",
