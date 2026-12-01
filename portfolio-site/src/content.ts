@@ -773,7 +773,7 @@ export const details: Detail[] = [
       "A browser-based 3D celestial-sphere simulator for teaching basic astronomy, built with the USAC Astronomy Club.",
     links: [
       { label: "Web app (Vietnamese)", href: "https://astrosphere.clbtvusac.com/" },
-      { label: "Talk show post", href: "https://www.facebook.com/share/p/18uPBnU2va/" },
+      { label: "Workshop post", href: "https://www.facebook.com/share/p/18uPBnU2va/" },
       { label: "USAC", href: "#usac" },
     ],
     hero: [
@@ -799,7 +799,7 @@ export const details: Detail[] = [
     impact: {
       title: "Impact",
       bullets: [
-        "Introduced to the public at a USAC talk show.",
+        "Introduced at a USAC workshop (Sep 2026).",
         "Now used in USAC's own classes to teach how the sky moves with time and latitude.",
       ],
     },
