@@ -821,7 +821,7 @@ export const groups = {
       I("dtel-1.jpg", "The homemade D70F700 refractor on its tripod"),
       I("sky-1.jpg", "SkyScore observing planner"),
     ],
-    order: ["jointguard", "telescope", "scam-shield", "skyscore", "astrosphere"],
+    order: ["skyscore", "jointguard", "telescope", "scam-shield", "astrosphere"],
     backLabel: "Projects",
   },
 } as const;
