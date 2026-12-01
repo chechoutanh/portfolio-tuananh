@@ -194,10 +194,10 @@ export const details: Detail[] = [
   {
     slug: "pasc",
     group: "leadership",
-    role: "Vice President · Sep 2025 – Present",
+    role: "Vice President · Sep 2025 – Sep 2026",
     title: "PAsC Astronomy Club",
     intro:
-      "The astronomy club of VNU-HCM High School for the Gifted. I help run its 40 members, a student research team, and public workshops that put telescopes in front of hundreds of people.",
+      "The astronomy club of VNU-HCM High School for the Gifted. A long-time member, I served as Vice President for the 2025–2026 term, helping run its 40 members, a student research team, and public workshops that put telescopes in front of hundreds of people.",
     links: [
       { label: "Fanpage", href: "https://www.facebook.com/ptnkastronomyclub" },
       { label: "HELIOS", href: "https://drive.google.com/drive/folders/1c2HT-epBzwCxnD8LMttI07JGfefEfmVu" },
@@ -260,10 +260,10 @@ export const details: Detail[] = [
   {
     slug: "usac",
     group: "leadership",
-    role: "Vice President → Project Lead · Jan 2025 – Present",
+    role: "Vice President (Jan – Sep 2025) → AstroSphere Project Lead",
     title: "USAC Astronomy Club",
     intro:
-      "The University of Science astronomy club, with 24,000+ followers. I was Vice President (Jan – Sep 2025) and have been Project Lead since Sep 2025.",
+      "The University of Science astronomy club, with 24,000+ followers. I was Vice President from Jan to Sep 2025. I have since stepped back from day-to-day club work to lead the club's AstroSphere project.",
     links: [
       { label: "Fanpage", href: "https://www.facebook.com/clbusac" },
       { label: "AstroSphere", href: "#astrosphere" },
@@ -275,10 +275,10 @@ export const details: Detail[] = [
     ],
     bulletsTitle: "What I did",
     bullets: [
-      "Coordinated talk shows, star- and Moon-observing nights and school exchanges.",
+      "As Vice President, coordinated talk shows, star- and Moon-observing nights and school exchanges.",
       "Helped run booths at the 2025 Space Science Festival (solar observing for hundreds of visitors) and 2025 Student–Enterprise Day alongside 33 companies.",
       "Supported the club's academic articles and shared telescopes and mounts with PAsC.",
-      "Now lead small product projects, including AstroSphere's orbital computation team.",
+      "Now focus only on AstroSphere, leading its orbital computation team, with less time in other club activities.",
     ],
     stats: [
       { value: "24,000+", label: "Followers" },
@@ -318,7 +318,7 @@ export const details: Detail[] = [
     role: "Co-Founder · Apr 2026 – Present",
     title: "Solar Pulse Hub",
     intro:
-      "An e-waste and solar-energy initiative: we raise funds by collecting e-waste for recycling, donate solar lights and scholarships, and teach children how energy works.",
+      "An e-waste and solar-energy initiative: we raise funds by collecting e-waste for recycling, donate solar lights and scholarships, and teach children how energy works. Our trips and classes ran in summer 2026; since then we run donation campaigns.",
     links: [{ label: "Website", href: "https://solarpulsehub.lovable.app/" }],
     hero: [
       I("solar-1.jpg", "Solar Pulse Hub fundraising station"),
@@ -328,8 +328,9 @@ export const details: Detail[] = [
     bulletsTitle: "What I did",
     bullets: [
       "Raised 15,000,000 VND (~US$570) by collecting e-waste for recycling.",
-      "Taught 6+ sessions on kinetic and solar energy to 40+ children at Tam Duc Shelter.",
+      "Taught 6+ sessions on kinetic and solar energy to 40+ children at Tam Duc Shelter (summer 2026).",
       "Donated 7 solar lights and supplies (~US$420) plus 40 scholarships to Tam Duc Shelter and Suoi Tuong Village.",
+      "Now keep the initiative going through online donation campaigns.",
     ],
     stats: [
       { value: "15M", label: "Raised", note: "VND from e-waste" },
@@ -367,7 +368,7 @@ export const details: Detail[] = [
     role: "President · Jan 2025 – Present",
     title: "MathMarvel",
     intro:
-      "A STEM outreach club. Our biggest project, SENSTEM, brought a hands-on science fair and classes to students in Dong Thap.",
+      "A STEM outreach club. Our biggest project, SENSTEM, brought a hands-on science fair and classes to students in Dong Thap in summer 2025. Since then the club's work is mainly writing and posting articles; teaching happens in summer.",
     links: [{ label: "Fanpage", href: "https://www.facebook.com/MathMarvel.Club" }],
     hero: [
       I("mm-1.jpg", "Teaching a class in Dong Thap"),
@@ -376,9 +377,10 @@ export const details: Detail[] = [
     ],
     bulletsTitle: "What I did",
     bullets: [
-      "Ran \"SENSTEM,\" a STEM outreach campaign in Dong Thap with a hands-on science fair (water rockets, remote-controlled cars).",
+      "Ran \"SENSTEM\" (summer 2025), a STEM outreach campaign in Dong Thap with a hands-on science fair (water rockets, remote-controlled cars).",
       "Organized English communication classes for 100 students.",
       "Distributed 28,000,000 VND (~US$1,080) in aid, including 30 health insurance scholarships and 100+ school supply packages.",
+      "Outside summer, keep the club active by writing and posting its articles.",
     ],
     stats: [
       { value: "100", label: "Students taught", note: "English classes" },
@@ -803,7 +805,7 @@ export const groups = {
     kicker: "Clubs & Initiatives",
     title: "Leadership & Community",
     intro:
-      "Most of my leadership happens under the night sky: running two astronomy clubs, bringing telescopes to public events, and turning STEM into something students in rural areas can touch.",
+      "Most of my leadership has happened under the night sky: helping lead two astronomy clubs, bringing telescopes to public events, and turning STEM into something students in rural areas can touch.",
     hero: [
       I("tel-2.jpg", "A young visitor at the PAsC telescope, Math Open Day Da Lat"),
       I("tel-3.jpg", "Solar viewing at the PAsC booth, Math Open Day Da Lat"),
