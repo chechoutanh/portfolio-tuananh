@@ -42,6 +42,15 @@ export const home = {
   title: "Nguyen Minh Tuan Anh",
   lede: "A high school student from Ho Chi Minh City (Class of 2027) who uses applied math to model and build things: a robot-arm fault detector tested on a real industrial arm, a homemade telescope, an observing planner. I also teach STEM to students in rural Vietnam.",
   portrait: I("portrait.jpg", "Nguyen Minh Tuan Anh"),
+  /** Project cards shown right under the hero, by slug. */
+  work: {
+    title: "Selected Projects",
+    items: [
+      { slug: "jointguard", cover: "/images/jg-2.jpg" },
+      { slug: "scam-shield", cover: "/images/ss-web.jpg" },
+      { slug: "telescope", cover: "/images/dtel-1.jpg" },
+    ],
+  },
   education: {
     title: "Education",
     items: [
@@ -114,7 +123,7 @@ export const home = {
         value: "5",
         valueLabel: "Engineering projects",
         title: "Projects",
-        text: "A detector for worn robot-arm joints tested on a real industrial arm, an observing planner used by four astronomy clubs, an anti-scam AI, a homemade telescope and a 3D sky simulator.",
+        text: "A detector for worn robot-arm joints tested on a real industrial arm, an observing planner used by three astronomy clubs, an anti-scam AI, a homemade telescope and a 3D sky simulator.",
       },
       {
         href: "#internship",
@@ -497,7 +506,7 @@ export const details: Detail[] = [
     hero: [
       I("jg-2.jpg", "Simulated robot arm raising an anomaly alarm"),
       I("jg-1.jpg", "JointGuard AI project page"),
-      I("jg-4.jpg", "How a joint fault shows up inside the physics"),
+      I("jg-5.jpg", "First results on real Yaskawa arm recordings"),
     ],
     bulletsTitle: "How it works",
     bullets: [
@@ -533,15 +542,20 @@ export const details: Detail[] = [
         I("jg-2.jpg", "Simulated robot arm raising an anomaly alarm"),
         I("jg-3.jpg", "Two-joint arm model built from the equations of motion"),
         I("jg-4.jpg", "How a joint fault shows up inside the physics"),
+        I("jg-5.jpg", "First results on real Yaskawa arm recordings"),
       ],
     },
     card: {
       subtitle: "Spotting worn robot-arm joints from control signals alone; built in simulation, now tested on a real industrial arm.",
+      bullets: [
+        "A worn joint needs more force to move. I built a robot-arm simulator that adds this friction, and a detector that watches only two signals the controller already records.",
+        "On a real Yaskawa robot, models trained only in simulation failed. One trained on 80 real recordings caught 12 of 12 faulty runs; the test set is small, so this is a first result.",
+      ],
       shots: [
         I("jg-1.jpg", "JointGuard AI project page"),
         I("jg-2.jpg", "Simulated robot arm raising an anomaly alarm"),
         I("jg-3.jpg", "Two-joint arm model built from the equations of motion"),
-        I("jg-4.jpg", "How a joint fault shows up inside the physics"),
+        I("jg-5.jpg", "First results on real Yaskawa arm recordings"),
       ],
       stats: [
         { value: "32/32", label: "Faulty runs caught in simulation", note: "No false alarms on healthy runs" },
@@ -595,6 +609,10 @@ export const details: Detail[] = [
     },
     card: {
       subtitle: "Homemade achromatic refractor",
+      bullets: [
+        "Calculated the optical lengths, then designed and built the PVC tube assembly to hold the lenses and limit chromatic aberration.",
+        "Main instrument at PAsC events, used to view the Sun safely through a solar filter.",
+      ],
       shots: [
         I("dtel-1.jpg", "The homemade D70F700 refractor on its tripod"),
         I("dtel-2.jpg", "The PVC tube assembly with clamps and finder scope"),
@@ -602,7 +620,7 @@ export const details: Detail[] = [
         I("dtel-6.jpg", "Eyepiece set used with the telescope"),
       ],
       stats: [
-        { value: "70 mm · f/10", label: "Homemade achromatic refractor" },
+        { value: "70 mm · f/10", label: "Aperture and focal ratio" },
         { value: "300+", label: "People viewed the Sun through it" },
       ],
     },
@@ -655,6 +673,10 @@ export const details: Detail[] = [
     },
     card: {
       subtitle: "An AI-powered tool that helps people recognize online scams. Competition partners: Google, AWS.",
+      bullets: [
+        "Led a 4-member team building a bilingual (VI/EN) web app and browser extension that checks text, images, videos and files.",
+        "Compiled the training dataset and trained the detection models with support from one teammate.",
+      ],
       shots: [
         I("ss-1.jpg", "Scam Shield content checker"),
         I("ss-2.jpg", "Scam Shield warning-signs report"),
@@ -673,7 +695,7 @@ export const details: Detail[] = [
     role: "Developer · Feb 2025 – Present",
     title: "SkyScore",
     intro:
-      "An open-source observing planner, advised by Dr. Nguyen Ngoc Duy. Four astronomy clubs use it: USAC (University of Science), PAsC (my school), PAC (Huynh Man Dat High School for the Gifted) and SEAC (International University). Its saved forecast picked the observing time at 11 of 20 logged sessions, including the HELIOS workshop.",
+      "An open-source observing planner, advised by Dr. Nguyen Ngoc Duy. Three astronomy clubs have used it: USAC (University of Science), PAsC (my school) and SEAC (International University). It was used while planning 11 sessions, including the HELIOS workshop.",
     links: [
       { label: "Website", href: "https://skycore.streamlit.app/" },
       { label: "GitHub", href: "https://github.com/chechoutanh/Skycore" },
@@ -687,12 +709,12 @@ export const details: Detail[] = [
     bullets: [
       "Scores every hour on target altitude, moonlight, cloud cover and seeing, using Astropy and Open-Meteo forecasts.",
       "Multi-objective optimization: best consecutive-hour window search, Pareto-front analysis, and a 500-weight-set robustness check.",
-      "Checked on 20 real observing nights: the cloud forecast it uses (Open-Meteo) was within 3.1 points of observers' cloud estimates, vs. 23.3 for guessing the average; its seeing ranking matched observers' (correlation 0.95). Small sample, judged by eye.",
+      "No accuracy result yet: the evaluation code is ready, and on-the-spot logs are the next step.",
       "Random Forest seeing predictor, openly trained on physics-based proxy labels; bilingual Streamlit app with 21 pytest tests.",
     ],
     stats: [
-      { value: "3.1 pts", label: "Cloud-forecast error", note: "Open-Meteo vs. 20 logged nights; average-guess: 23.3" },
-      { value: "11 / 20", label: "Sessions planned", note: "Logged sessions timed with SkyScore" },
+      { value: "500", label: "Random weight sets", note: "In robustness checks" },
+      { value: "11", label: "Sessions planned", note: "With help from SkyScore" },
       { value: "4", label: "Criteria", note: "Altitude, Moon, cloud, seeing" },
     ],
     math: {
@@ -702,16 +724,16 @@ export const details: Detail[] = [
     impact: {
       title: "Impact on users",
       bullets: [
-        "Used by four astronomy clubs (USAC, PAsC, PAC at Huynh Man Dat High School, SEAC at IU) across 30+ observing sessions.",
-        "At 11 of the 20 logged sessions, the saved SkyScore forecast set the observing time, including the HELIOS workshop.",
-        "Across those 30+ sessions in 16 places, the clubs directly reached 1,223+ people. Many sessions were booths at larger public events, whose total attendance was 10,321+ by organisers' estimates; not all of this reach is due to SkyScore.",
-        "Each session is logged in the app with photos and a link to the club's post.",
+        "Used by three astronomy clubs: USAC, PAsC and SEAC.",
+        "SkyScore was used while planning 11 sessions, including the HELIOS workshop.",
+        "Across all their sessions (30+, most not planned with SkyScore), four clubs (these three and PAC) directly reached about 1,223 people. Many sessions were booths at larger public events, whose total attendance was 10,321+ by organisers' estimates; not all of this reach is due to SkyScore.",
+        "20 of these sessions are logged so far, most with a link to the club's post.",
       ],
     },
     tags: ["Applied Math", "Astropy", "Streamlit", "Optimization", "Machine learning"],
     gallery: {
-      title: "Applied Sessions",
-      caption: "observing sessions planned with SkyScore",
+      title: "Club Sessions",
+      caption: "sessions run by the clubs; not all were planned with SkyScore",
       images: [
         I("sky-ev-01.jpg", "Spreading astronomy in An Giang"),
         I("sky-ev-02.jpg", "Spreading astronomy in An Giang"),
@@ -752,15 +774,19 @@ export const details: Detail[] = [
       ],
     },
     card: {
-      subtitle: "Open-source observing planner, advised by Dr. Nguyen Ngoc Duy. Used by four school and university astronomy clubs in Vietnam; its saved forecast picked the observing time at 11 of 20 logged sessions, including the HELIOS workshop.",
+      subtitle: "Open-source observing planner, advised by Dr. Nguyen Ngoc Duy. Used by three astronomy clubs (USAC, PAsC, SEAC) while planning 11 observing sessions, including the HELIOS workshop.",
+      bullets: [
+        "Scores every hour on target altitude, moonlight, cloud cover and seeing, then finds the best observing window.",
+        "No accuracy result yet: the evaluation code is ready, and on-the-spot logs are the next step.",
+      ],
       shots: [
         I("sky-1.jpg", "SkyScore app: best observing window and hourly score"),
         I("sky-2.jpg", "SkyScore criteria and predicted seeing charts"),
         I("sky-3.jpg", "SkyScore README: pipeline and mathematical model"),
       ],
       stats: [
-        { value: "0.95", label: "Seeing rank correlation on 20 real nights", note: "Vs. observers' by-eye ratings" },
-        { value: "11 / 20", label: "Logged sessions planned with SkyScore" },
+        { value: "500", label: "Random weight sets in robustness checks" },
+        { value: "11", label: "Sessions planned with help from SkyScore" },
       ],
     },
   },
@@ -814,6 +840,10 @@ export const details: Detail[] = [
     },
     card: {
       subtitle: "A browser-based 3D celestial-sphere simulator for teaching basic astronomy, used in 20+ USAC club sessions.",
+      bullets: [
+        "Lead the 20-member project team and own the computation core; a teammate owns the 3D interface.",
+        "Checked every coordinate transformation automatically against the astronomy-engine library.",
+      ],
       shots: [
         I("astro-1.jpg", "AstroSphere celestial-sphere simulator"),
         I("astro-2.jpg", "The 3D celestial sphere with the horizon and celestial pole"),

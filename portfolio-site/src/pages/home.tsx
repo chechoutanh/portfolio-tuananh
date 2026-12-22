@@ -3,7 +3,7 @@ import { ArrowDown, ArrowUpRight, Download, Mail } from "lucide-react";
 import { Heading, StatGrid } from "@/components/blocks";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
-import { home, site } from "@/content";
+import { details, home, site } from "@/content";
 
 function Portrait() {
   const [failed, setFailed] = useState(false);
@@ -52,8 +52,8 @@ export function Home() {
             <p className="max-w-xl text-lg leading-7 text-muted-foreground">{home.lede}</p>
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <Button asChild size="lg" className="group">
-                <a href="#journey">
-                  My Journey
+                <a href="#work">
+                  My Projects
                   <ArrowDown className="transition-transform duration-200 group-hover:translate-y-0.5" />
                 </a>
               </Button>
@@ -76,6 +76,43 @@ export function Home() {
           </div>
           <div className="mx-auto w-full max-w-sm lg:max-w-none">
             <Portrait />
+          </div>
+        </div>
+      </section>
+
+      <section className="border-b py-14" id="work">
+        <div className="container">
+          <Heading title={home.work.title} />
+          <div className="grid gap-4 md:grid-cols-3">
+            {home.work.items.map(({ slug, cover }, i) => {
+              const d = details.find((x) => x.slug === slug);
+              if (!d) return null;
+              return (
+                <a
+                  key={d.slug}
+                  href={`#${d.slug}`}
+                  className="reveal lift group flex min-w-0 flex-col overflow-hidden rounded-lg border bg-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  style={{ ["--reveal-delay" as string]: `${i * 60}ms` }}
+                >
+                  <img src={cover} alt="" className="aspect-[16/10] w-full border-b object-cover" />
+                  <div className="flex flex-1 flex-col gap-2 p-5">
+                    <h3 className="flex items-center justify-between gap-2 text-headline-sm">
+                      {d.title}
+                      <ArrowUpRight className="size-5 shrink-0 text-primary transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                    </h3>
+                    <p className="text-sm leading-[1.375rem] text-muted-foreground">{d.card.subtitle}</p>
+                    <ul className="mt-auto grid gap-2 border-t pt-3 text-sm">
+                      {d.card.stats.map((s) => (
+                        <li key={s.label}>
+                          <b className="text-primary tabular-nums">{s.value}</b> {s.label}
+                          {s.note && <span className="block text-xs text-muted-foreground">{s.note}</span>}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </a>
+              );
+            })}
           </div>
         </div>
       </section>
