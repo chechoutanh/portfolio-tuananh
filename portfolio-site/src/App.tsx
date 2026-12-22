@@ -24,8 +24,9 @@ export default function App() {
     document.title = label ? `${label} · ${site.short}` : `${site.short} Portfolio`;
 
     const target = route.page === "home" && route.hash ? document.getElementById(route.hash) : null;
-    if (target) target.scrollIntoView();
-    else window.scrollTo(0, 0);
+    // "instant" overrides the CSS smooth scroll, which opens new pages mid-way and is dropped on first load.
+    if (target) target.scrollIntoView({ behavior: "instant" });
+    else window.scrollTo({ top: 0, behavior: "instant" });
   }, [route.hash, route.page, route.slug]);
 
   return (

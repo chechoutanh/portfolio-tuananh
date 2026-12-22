@@ -28,6 +28,7 @@ jg-1.jpg
 jg-2.jpg
 jg-3.jpg
 jg-4.jpg
+jg-5.jpg
 logo-tdn.webp
 logo-vnu-hcm.webp
 mm-1.jpg
