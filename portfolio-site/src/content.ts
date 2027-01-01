@@ -165,6 +165,9 @@ export const achievements = {
     I("stemco-gold.jpg", "STEMCO Physics gold certificate"),
     I("simso-silver.jpg", "SIMSO 2025 international round silver award certificate"),
     I("simso-gold.jpg", "SIMSO 2025 national round gold award certificate"),
+    I("aime-cert.jpg", "AIME 2026 qualifier certificate")
+    I("amc-cert.jpg", "AMC 2025 top 5% certificate")
+    I("fpt robotics.jpg", "fpt robotics certificate")
     I("asmo-silver.jpg", "ASMO 2025 mathematics silver award certificate"),
     I("eso-silver.jpg", "Einstein Olympiad silver medal and certificate"),
   ],
