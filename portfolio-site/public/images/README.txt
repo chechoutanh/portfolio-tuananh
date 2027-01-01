@@ -1,6 +1,8 @@
 Put every photo in this folder using these exact file names.
 A missing file is hidden automatically, so the site works before all photos are added.
 
+aime-cert.jpg
+amc-cert.jpg
 asmo-silver.jpg
 astro-1.jpg
 astro-2.jpg
@@ -14,6 +16,7 @@ dtel-4.jpg
 dtel-5.jpg
 dtel-6.jpg
 eso-silver.jpg
+fpt-robotics.jpg
 gia-lai-1.jpg
 gia-lai-2.jpg
 gia-lai-3.jpg
