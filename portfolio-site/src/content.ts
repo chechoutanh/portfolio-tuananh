@@ -171,6 +171,7 @@ export const achievements = {
     I("fpt-robotics.jpg", "FPTU AI & Robotics Challenge 2025 certificate"),
     I("asmo-silver.jpg", "ASMO 2025 mathematics silver award certificate"),
     I("eso-silver.jpg", "Einstein Olympiad silver medal and certificate"),
+    I("kangaroo-cert.jpg", "International Kangaroo Math Contest 2025 top 20% certificate"),
   ],
 };
 
