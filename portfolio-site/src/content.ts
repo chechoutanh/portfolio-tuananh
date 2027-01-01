@@ -380,7 +380,7 @@ export const details: Detail[] = [
   {
     slug: "mathmarvel",
     group: "leadership",
-    role: "President · Jan 2025 – Present",
+    role: "Founder & President · Jan 2025 – Present",
     title: "MathMarvel",
     intro:
       "A STEM outreach club. Our biggest project, SENSTEM, brought a hands-on science fair and classes to students in Dong Thap in summer 2025. Since then the club's work is mainly writing and posting articles; teaching happens in summer.",
