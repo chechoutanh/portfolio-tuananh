@@ -1,4 +1,3 @@
-import { A } from "@/components/ext-link";
 import { Heading, PageIntro } from "@/components/blocks";
 import { PhotoGrid } from "@/components/photo-grid";
 import { Badge } from "@/components/ui/badge";
@@ -18,7 +17,7 @@ export function Achievements() {
           <table className="w-full min-w-[40rem] border-collapse text-left text-sm">
             <thead>
               <tr className="border-b">
-                {["Award", "Competition", "Level", "Year", "Proof"].map((h) => (
+                {["Award", "Competition", "Level", "Year"].map((h) => (
                   <th key={h} className="px-4 py-3 text-label font-medium uppercase text-muted-foreground">
                     {h}
                   </th>
@@ -39,9 +38,6 @@ export function Achievements() {
                     </Badge>
                   </td>
                   <td className="px-4 py-3 font-mono text-xs tabular-nums">{r.year}</td>
-                  <td className="whitespace-nowrap px-4 py-3">
-                    <A href={r.href}>View</A>
-                  </td>
                 </tr>
               ))}
             </tbody>

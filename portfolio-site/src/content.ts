@@ -97,10 +97,10 @@ export const home = {
     items: [
       {
         href: "#achievements",
-        value: "6",
+        value: "9",
         valueLabel: "Medals & awards",
         title: "Achievements",
-        text: "4th of 100 teams at RMIT Tech Camp 2026 with our anti-scam AI, plus olympiad medals in physics and mathematics.",
+        text: "AIME qualifier, 4th of 100 teams at RMIT Tech Camp 2026 with our anti-scam AI, plus olympiad medals in physics and mathematics.",
       },
       {
         href: "#leadership",
@@ -140,7 +140,7 @@ export const achievements = {
   kicker: "Honors & Awards",
   title: "Achievements & Recognition",
   intro:
-    "4th of 100 teams at RMIT Tech Camp 2026, a national innovation competition, with an AI tool our team built against online scams; plus olympiad medals in physics and mathematics.",
+    "AIME qualifier and top 5% on the AMC 10; 4th of 100 teams at RMIT Tech Camp 2026, a national innovation competition, with an AI tool our team built against online scams; plus olympiad medals in physics and mathematics.",
   hero: [
     I("rmit-tech-camp.jpg", "RMIT Tech Camp 2026 4th place certificate"),
     I("stemco-gold.jpg", "STEMCO Physics gold certificate"),
@@ -148,12 +148,15 @@ export const achievements = {
   ],
   awardsTitle: "Awards",
   awards: [
-    { rank: "4th", name: "RMIT Tech Camp 2026 Grand Finals, Innovation (Scam Shield)", note: "Top 4 of 100 teams nationwide", level: "National", year: "2026", href: "https://drive.google.com/drive/folders/1UlcaKxA5tdPe7pxiMfYQbW6Bg0qIKPwu" },
-    { rank: "Gold", name: "International Math and Science Competitions (STEMCO), Physics", note: "Top 5% of 10,000+", level: "International", year: "2025", href: "https://drive.google.com/file/d/1ceew8FQFZPuu8wmvNGMGUZho5zsu3NPp/view?usp=sharing" },
-    { rank: "Silver", name: "Siam International Math and Science Olympics (SIMSO), Mathematics", level: "International", year: "2025", href: "https://drive.google.com/file/d/1hiGDcspkXNYneYlyu7kakIpWTwt4jkAR/view?usp=sharing" },
-    { rank: "Gold", name: "Siam International Math and Science Olympics (SIMSO), Mathematics", level: "National", year: "2025", href: "https://drive.google.com/file/d/1UObp_HCZV6rmjDq-yN9QuUdDlmETt2db/view?usp=sharing" },
-    { rank: "Silver", name: "Asian Science and Mathematics Olympiad (ASMO), Mathematics", note: "Top 12% nationally", level: "National", year: "2025", href: "https://drive.google.com/file/d/1irhiBta3YT_qPubarQJfOOa5KaNS-sUz/view?usp=drive_link" },
-    { rank: "Silver", name: "Einstein Olympiad (ESO), Mathematics", note: "Top 15% nationally", level: "National", year: "2026", href: "https://drive.google.com/file/d/1aZqDuGnVpVSIynVD1KT-NplCnek86AXy/view?usp=drive_link" },
+    { rank: "Qualifier", name: "American Invitational Mathematics Examination (AIME), MAA", level: "International", year: "2026" },
+    { rank: "Top 5%", name: "American Mathematics Competition 10 (AMC 10), MAA", level: "International", year: "2025" },
+    { rank: "4th", name: "RMIT Tech Camp 2026 Grand Finals, Innovation (Scam Shield)", note: "Top 4 of 100 teams nationwide", level: "National", year: "2026" },
+    { rank: "Gold", name: "International Math and Science Competitions (STEMCO), Physics", note: "Top 5% of 10,000+", level: "International", year: "2025" },
+    { rank: "1st", name: "FPTU AI & Robotics Challenge 2025, FPT University, Robotics", level: "National", year: "2025" },
+    { rank: "Silver", name: "Siam International Math and Science Olympics (SIMSO), Mathematics", level: "International", year: "2025" },
+    { rank: "Gold", name: "Siam International Math and Science Olympics (SIMSO), Mathematics", level: "National", year: "2025" },
+    { rank: "Silver", name: "Asian Science and Mathematics Olympiad (ASMO), Mathematics", note: "Top 12% nationally", level: "National", year: "2025" },
+    { rank: "Silver", name: "Einstein Olympiad (ESO), Mathematics", note: "Top 15% nationally", level: "National", year: "2026" },
   ],
   certsTitle: "Certificates",
   certsRef: "click to enlarge",
